@@ -21,27 +21,17 @@ nav a { font-size: .9rem; color: var(--muted); text-decoration: none; }
 .layout { padding: 48px 0 72px; }
 .profile {
   display: grid;
-  grid-template-columns: clamp(164px, 21vw, 192px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) 38%;
   align-items: center;
   gap: clamp(26px, 4vw, 44px);
   margin-bottom: 40px;
 }
-.profile-photo {
-  display: block;
-  aspect-ratio: 1;
-  overflow: hidden;
-  border-radius: 12px;
-  background: #edf1f5;
-}
+.profile-photo { display: block; }
 .profile-photo img {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: left center;
-  /* Frame the off-center subject while keeping the linked photograph whole. */
-  transform: scale(2.05);
-  transform-origin: 25% 66%;
+  height: auto;
+  border-radius: 8px;
 }
 h1 { font-family: Georgia, "Times New Roman", serif; font-size: 2.65rem; font-weight: 400; letter-spacing: -.045em; line-height: 1.13; margin: 0; }
 .role { margin: 16px 0 10px; line-height: 1.75; }
@@ -71,6 +61,7 @@ strong { font-weight: 600; }
 .education-row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
 .education-row + .education-row { margin-top: 20px; }
 .education-row .secondary { flex-shrink: 0; }
+.experience-description { margin-top: 6px; }
 h3 { font-size: 1rem; font-weight: 600; margin: 0; }
 .education-row p, .secondary { color: var(--muted); font-size: .9rem; }
 footer { border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 23px 0 30px; color: var(--muted); font-size: .8rem; }
@@ -84,11 +75,13 @@ footer a { text-decoration: none; }
   .layout { padding: 36px 0 56px; }
   h1 { max-width: 100%; font-size: 2.4rem; }
 }
-@media (max-width: 540px) {
+@media (max-width: 600px) {
   .profile { grid-template-columns: 1fr; gap: 20px; margin-bottom: 32px; }
-  .profile-photo { width: clamp(140px, 38vw, 168px); }
+  .profile-photo { width: min(100%, 360px); }
   .profile .role { margin: 10px 0 0; }
   .contact-links { margin-top: 14px; gap: 0 8px; }
+}
+@media (max-width: 540px) {
   .education-row { flex-direction: column; gap: 4px; }
 }
 @media (max-width: 380px) {
