@@ -61,7 +61,6 @@ strong { font-weight: 600; }
 .education-row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
 .education-row + .education-row { margin-top: 20px; }
 .education-row .secondary { flex-shrink: 0; }
-.experience-description { margin-top: 6px; }
 h3 { font-size: 1rem; font-weight: 600; margin: 0; }
 .education-row p, .secondary { color: var(--muted); font-size: .9rem; }
 footer { border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 23px 0 30px; color: var(--muted); font-size: .8rem; }
